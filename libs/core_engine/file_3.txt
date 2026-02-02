@@ -1,0 +1,2 @@
+Refactor by Frank
+Log: 0.45963544274175294
